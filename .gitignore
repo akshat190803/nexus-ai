@@ -1,0 +1,58 @@
+# Java and Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA and macOS
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+.AppleDouble
+._*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets/
+*.pem
+*.key
+*.p12
+*.jks
+
+# Model weights and local datasets
+models/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.onnx
+/data/*
+!/data/README.md
+!/data/samples/
+
+# Logs and generated output
+*.log
+logs/
+build/
+dist/
+out/
+generated/

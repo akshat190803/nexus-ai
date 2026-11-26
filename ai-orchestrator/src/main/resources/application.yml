@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: nexus-ai-orchestrator
+
+server:
+  address: 127.0.0.1
+  port: 8080
+
+nexusai:
+  version: "@project.version@"
+
+management:
+  endpoints:
+    web:
+      discovery:
+        enabled: false
+      exposure:
+        include: health
